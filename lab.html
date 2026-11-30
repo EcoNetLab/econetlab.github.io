@@ -143,7 +143,7 @@
 
         <a href="#network">Computer Network</a>
         <a href="#accel">Accelerometer</a>
-        <a href="#hardware">Hardware</a>
+        <a href="#cameras">Cameras</a>
         <a href="#github">Lab Github</a>
         <a href="#timeplan">Time Plan</a>
         <a href="#vibration">Vibration Primer</a>
@@ -192,14 +192,30 @@
             </p>
             <p>
                 The accelerometer communicates with the raspberry <i>raspct02</i> using the <a href="https://developer.analog.com/docs/linux/drivers/iio-accelerometer/adxl355.html">dedicated driver</a>.
+                The diagram below show the wiring colors of the connections between ADXL355 -- Raspberry.
+            </p>
+            <p>
+		Wiring ADXL355 – Raspberry
+		The ADXL355 has two pin heads, P1 and P2. P1 drives the board and connects the DRDY with the GPIO of the Raspberry. P2 provides the data communication channels. The schematics of the wiring with the color of the wires used is shown below.
+
+P1.1 and P1.3 (RED) – V3.3
+P1.5 (BLACK) – Ground
+P1.6 (GREEN) – GPIO27
+P2.2 (BLUE) – CE0
+P2.4 (WHITE) – SCLK
+P2.5 (PURPLE) – MOSI
+P2.6 (YELLOW) – MISO
+</p>
+
+	     <p>
                 Data can be viewed, saved and downloaded connecting to <i>raspct02</i> through HTML (port 8080).
                 Code for acquiring data and HTML connection is hosted at <a href="https://github.com/EcoNetLab/adxl">https://github.com/EcoNetLab/adxl</a>.
             </p>
         <hr>
 
-        <h2 id="hardware">Hardware</h2>
+        <h2 id="cameras">Cameras</h2>
 
-        <h3 id="alvium">Cameras Alvium G1-240c</h3>
+        <p>The cameras are Alvium G1-240c:</p>
 
         <ul>
             <li>Resolution = 1936 (H) × 1216 (V)</li>
