@@ -104,7 +104,7 @@
       border: 1px solid var(--line); border-radius: 14px; overflow-x: auto;
       font-family: Consolas, monospace;
     }
-    code { font-size: 14px; }
+    code { font-size: 14px; color: dodgerblue; }
     .page a { font-weight: 600; text-decoration: underline; text-decoration-color: #b9d7ce; text-underline-offset: 3px; }
     .page a:hover { text-decoration-color: currentColor; }
 
@@ -305,6 +305,15 @@
                     <li>Maximum output rate 4kHz</li>
                 </ul>
             </p>
+
+            <p>
+                The accelerometer communicates with the raspberry <i>raspct02</i> using the <a href="https://developer.analog.com/docs/linux/drivers/iio-accelerometer/adxl355.html">dedicated driver</a>.
+                Data can be viewed, saved and downloaded requesting data from the <i>raspct02</i> through HTML (port 8080).
+                Run <code>host raspct02</code> to get the IP address in the local network.
+                Code for acquiring data and HTML connection is hosted at <a href="https://github.com/EcoNetLab/adxl">https://github.com/EcoNetLab/adxl</a>.
+            </p>
+
+            <h3>Details for the ADXL355</h3>
             <p>
                 The EVAL-ADXL355Z is an evaluation board that allows quick evaluation of the performance of the accelerometer.
                 The evaluation board has two sets (P1 and P2) of 6 pinholes.
@@ -317,13 +326,7 @@
                 <figcaption>Evaluation board with the ADXL355</figcaption>
             </figure>
 
-            <p>
-                The accelerometer communicates with the raspberry <i>raspct02</i> using the <a href="https://developer.analog.com/docs/linux/drivers/iio-accelerometer/adxl355.html">dedicated driver</a>.
-                Data can be viewed, saved and downloaded connecting to <i>raspct02</i> through HTML (port 8080).
-                Code for acquiring data and HTML connection is hosted at <a href="https://github.com/EcoNetLab/adxl">https://github.com/EcoNetLab/adxl</a>.
-            </p>
-
-            <h3>ADXL355 Registry Table</h3>
+            <h4>ADXL355 Registry Table</h4>
             <p>
                 <table>
                     <tr>
