@@ -9,9 +9,9 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="210mm"
-   height="297mm"
-   viewBox="0 0 210 297"
+   width="65.509163mm"
+   height="34.146065mm"
+   viewBox="0 0 65.509163 34.146065"
    version="1.1"
    id="svg8"
    inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
@@ -25,29 +25,31 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="7.9195959"
-     inkscape:cx="162.77632"
-     inkscape:cy="901.07361"
+     inkscape:zoom="1.4"
+     inkscape:cx="291.21655"
+     inkscape:cy="163.53612"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
      showguides="true"
      inkscape:guide-bbox="true"
      inkscape:window-width="1920"
-     inkscape:window-height="995"
-     inkscape:window-x="1920"
-     inkscape:window-y="0"
+     inkscape:window-height="968"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
      inkscape:window-maximized="1">
     <inkscape:grid
        type="xygrid"
-       id="grid815" />
+       id="grid815"
+       originx="-11.357764"
+       originy="-218.64446" />
     <sodipodi:guide
-       position="20.446118,237.06808"
+       position="9.0883534,18.423612"
        orientation="1,0"
        id="guide817"
        inkscape:locked="false" />
     <sodipodi:guide
-       position="40.892237,226.51093"
+       position="29.534472,7.8664618"
        orientation="1,0"
        id="guide819"
        inkscape:locked="false" />
@@ -60,21 +62,22 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
-     id="layer1">
+     id="layer1"
+     transform="translate(-11.357764,-44.20947)">
     <rect
        style="opacity:1;fill:#cf0000;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect825"
        width="20.446119"
        height="1.9490415"
        x="20.446117"
-       y="48.893963"
+       y="49.094418"
        ry="0.97452074"
        rx="0.97452074" />
     <rect
@@ -83,7 +86,7 @@
        width="20.446119"
        height="1.9490415"
        x="20.446114"
-       y="54.185631"
+       y="53.461391"
        ry="0.97452074"
        rx="0.97452074" />
     <rect
@@ -92,7 +95,7 @@
        width="20.446119"
        height="1.9490415"
        x="20.446114"
-       y="70.060631"
+       y="66.551552"
        ry="0.97452074"
        rx="0.97452074" />
     <rect
@@ -101,7 +104,7 @@
        width="20.446119"
        height="1.9490415"
        x="20.446114"
-       y="59.477299"
+       y="57.622532"
        ry="0.97452074"
        rx="0.97452074" />
     <rect
@@ -110,7 +113,7 @@
        width="20.446119"
        height="1.9490415"
        x="20.446114"
-       y="64.768967"
+       y="62.123142"
        ry="0.97452074"
        rx="0.97452074" />
     <rect
@@ -119,7 +122,7 @@
        width="20.446119"
        height="1.9490415"
        x="20.446117"
-       y="75.352295"
+       y="71.11898"
        ry="0.97452074"
        rx="0.97452074" />
     <rect
@@ -128,41 +131,109 @@
        width="20.446119"
        height="1.9490415"
        x="20.446117"
-       y="80.643959"
+       y="75.352318"
        ry="0.97452074"
        rx="0.97452074" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:arial;-inkscape-font-specification:arial;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="42.295399"
-       y="50.978397"
+       y="46.74506"
        id="text883"><tspan
          sodipodi:role="line"
          id="tspan881"
          x="42.295399"
-         y="50.978397"
-         style="stroke-width:0.26458332">3.3 V</tspan></text>
+         y="46.74506"
+         style="stroke-width:0.26458332">3.3 V</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="51.154781"
+         style="stroke-width:0.26458332"
+         id="tspan851">3.3 V</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="55.564503"
+         style="stroke-width:0.26458332"
+         id="tspan872">GROUND</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="59.974228"
+         style="stroke-width:0.26458332"
+         id="tspan876">GPIO 27</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="64.383949"
+         style="stroke-width:0.26458332"
+         id="tspan880">SPI0 CE0 (GPIO 8)</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="68.793671"
+         style="stroke-width:0.26458332"
+         id="tspan882">SPI0 SCLK (GPIO 11)</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="73.203392"
+         style="stroke-width:0.26458332"
+         id="tspan884">SPI0 MOSI (GPIO 10)</tspan><tspan
+         sodipodi:role="line"
+         x="42.295399"
+         y="77.613113"
+         style="stroke-width:0.26458332"
+         id="tspan886">SPI0 MISO (GPIO 9)</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:arial;-inkscape-font-specification:arial;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="42.326"
-       y="56.212532"
-       id="text883-2"><tspan
+       x="11.085602"
+       y="46.776493"
+       id="text883-3"><tspan
          sodipodi:role="line"
-         id="tspan881-9"
-         x="42.326"
-         y="56.212532"
-         style="stroke-width:0.26458332">GROUND</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.52777767px;line-height:1.25;font-family:arial;-inkscape-font-specification:arial;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="42.292587"
-       y="61.537605"
-       id="text883-1"><tspan
+         id="tspan881-6"
+         x="11.085602"
+         y="46.776493"
+         style="stroke-width:0.26458332">P1.1</tspan><tspan
          sodipodi:role="line"
-         id="tspan881-2"
-         x="42.292587"
-         y="61.537605"
-         style="stroke-width:0.26458332">GPIO</tspan></text>
+         x="11.085602"
+         y="51.186214"
+         style="stroke-width:0.26458332"
+         id="tspan849">P1.3</tspan><tspan
+         sodipodi:role="line"
+         x="11.085602"
+         y="55.595936"
+         style="stroke-width:0.26458332"
+         id="tspan870">P1.5</tspan><tspan
+         sodipodi:role="line"
+         x="11.085602"
+         y="60.005661"
+         style="stroke-width:0.26458332"
+         id="tspan874">P1.6</tspan><tspan
+         sodipodi:role="line"
+         x="11.085602"
+         y="64.415382"
+         style="stroke-width:0.26458332"
+         id="tspan878">P2.2</tspan><tspan
+         sodipodi:role="line"
+         x="11.085602"
+         y="68.825104"
+         style="stroke-width:0.26458332"
+         id="tspan888">P2.4</tspan><tspan
+         sodipodi:role="line"
+         x="11.085602"
+         y="73.234825"
+         style="stroke-width:0.26458332"
+         id="tspan890">P2.5</tspan><tspan
+         sodipodi:role="line"
+         x="11.085602"
+         y="77.644547"
+         style="stroke-width:0.26458332"
+         id="tspan892">P2.6</tspan></text>
+    <rect
+       style="opacity:1;fill:#cf0000;fill-opacity:1;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect825-75"
+       width="20.446119"
+       height="1.9490415"
+       x="20.446117"
+       y="44.660625"
+       ry="0.97452074"
+       rx="0.97452074" />
   </g>
 </svg>

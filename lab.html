@@ -313,21 +313,6 @@
                 Code for acquiring data and HTML connection is hosted at <a href="https://github.com/EcoNetLab/adxl">https://github.com/EcoNetLab/adxl</a>.
             </p>
 
-            <p>
-            Wiring ADXL355 – Raspberry
-            The ADXL355 has two pin heads, P1 and P2. P1 drives the board and connects the DRDY with the GPIO of the Raspberry. P2 provides the data communication channels. The schematics of the wiring with the color of the wires used is shown below.
-
-    P1.1 and P1.3 (RED) – V3.3
-    P1.5 (BLACK) – Ground
-    P1.6 (GREEN) – GPIO27
-    P2.2 (BLUE) – CE0
-    P2.4 (WHITE) – SCLK
-    P2.5 (PURPLE) – MOSI
-    P2.6 (YELLOW) – MISO
-    </p>
-
-             <p>
-
             <h3>Details for the ADXL355</h3>
             <p>
                 The EVAL-ADXL355Z is an evaluation board that allows quick evaluation of the performance of the accelerometer.
@@ -339,6 +324,15 @@
             <figure style="--figure-width: 100%; --caption-width: 60%;">
                 <img src="lab/eval-adxl355z-pins.png" alt="Evaluation board pins" width="30%px" class="center">
                 <figcaption>Evaluation board with the ADXL355</figcaption>
+            </figure>
+
+            <p>
+                P1 drives the board and connects the DRDY with the GPIO of the Raspberry. P2 provides the data communication channels. The schematics of the wiring with the color of the wires used is shown below.
+            </p>
+
+            <figure style="--figure-width: 35%; --caption-width: 60%;">
+                <img src="lab/rasp-adxl-wiring.svg" alt="Wiring ADXL-Raspberry" width="30%px" class="center">
+                <figcaption>ADXL - Raspberry wiring</figcaption>
             </figure>
 
             <p>
